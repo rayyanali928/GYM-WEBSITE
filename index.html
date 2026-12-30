@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pure Fitness Gym - Membership plans, weekly class schedule and enquiries in one place.">
+  <title>Pure Fitness Gym | Train Stronger</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">PURE <span>FITNESS</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#programs">Programs</a>
+        <a href="#membership">Membership</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#contact">Contact</a>
+        <a href="#membership" class="btn btn-red nav-cta">Join Now</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-kicker">Elite Performance Training</p>
+      <h1 class="hero-title">FORGE <span>YOUR</span> STRENGTH</h1>
+      <p class="hero-text">
+        Where ordinary people achieve extraordinary results. World-class coaches,
+        premium equipment, and a community driven by relentless ambition.
+      </p>
+      <div class="hero-buttons">
+        <a href="#membership" class="btn btn-red">Start Training</a>
+        <a href="#programs" class="btn btn-ghost">Explore Programs</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>3</strong><span>Membership Plans</span></div>
+        <div><strong>20</strong><span>Weekly Classes</span></div>
+        <div><strong>7</strong><span>Days Open</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="facilities">
+    <div class="container">
+      <p class="section-kicker">Inside Pure Fitness</p>
+      <h2 class="section-title">OUR <span>FACILITIES</span></h2>
+      <p class="section-sub">
+        Everything you need under one roof, plus clean lockers and showers.
+        Open Mon-Fri 5AM-11PM and Sat-Sun 6AM-9PM.
+      </p>
+
+      <div class="facility-grid">
+        <article class="facility-card">
+          <img src="images/gym5.png" alt="Member standing in the strength zone">
+          <div class="facility-info">
+            <h3>Strength Zone</h3>
+            <p>Free weights, power racks and benches for every lifting level.</p>
+          </div>
+        </article>
+
+        <article class="facility-card">
+          <img src="images/gym6.png" alt="Member with a skipping rope in the cardio area">
+          <div class="facility-info">
+            <h3>Cardio Area</h3>
+            <p>Treadmills, bikes, rowers and open space for conditioning.</p>
+          </div>
+        </article>
+
+        <article class="facility-card">
+          <img src="images/gym7.png" alt="Coach on the training floor">
+          <div class="facility-info">
+            <h3>Coaching Floor</h3>
+            <p>Coaches guide your sessions and run the classes in our weekly schedule.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="programs">
+    <div class="container">
+      <p class="section-kicker">What We Offer</p>
+      <h2 class="section-title">TRAINING <span>PROGRAMS</span></h2>
+      <p class="section-sub">
+        Scientifically designed programs tailored to every fitness level -
+        from beginner to elite athlete.
+      </p>
+
+      <div class="program-grid">
+        <article class="program-card">
+          <img src="images/gym2.png" alt="Athlete performing a heavy deadlift">
+          <div class="program-info">
+            <span class="program-num">01</span>
+            <span class="program-cat">Strength &amp; Power</span>
+            <h3>Powerlifting</h3>
+            <p>Build raw strength with squat, bench and deadlift cycles coached step by step.</p>
+            <a href="#membership" class="program-arrow" aria-label="View Powerlifting plan">&#10142;</a>
+          </div>
+        </article>
+
+        <article class="program-card">
+          <img src="images/gym3.png" alt="Athlete training with battle ropes">
+          <div class="program-info">
+            <span class="program-num">02</span>
+            <span class="program-cat">Cardio &amp; Endurance</span>
+            <h3>HIIT Fusion</h3>
+            <p>Fast, high-energy intervals that torch calories and build serious stamina.</p>
+            <a href="#membership" class="program-arrow" aria-label="View HIIT Fusion plan">&#10142;</a>
+          </div>
+        </article>
+
+        <article class="program-card">
+          <img src="images/gym4.png" alt="Athlete training with dumbbells">
+          <div class="program-info">
+            <span class="program-num">03</span>
+            <span class="program-cat">Aesthetics</span>
+            <h3>Hypertrophy</h3>
+            <p>Targeted muscle-building splits designed for lean, athletic physiques.</p>
+            <a href="#membership" class="program-arrow" aria-label="View Hypertrophy plan">&#10142;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="membership">
+    <div class="container">
+      <p class="section-kicker">Membership</p>
+      <h2 class="section-title">MEMBERSHIP <span>PLANS</span></h2>
+      <p class="section-sub">
+        Flexible plans built around your goals and budget.
+        No hidden fees, no contracts - switch or cancel anytime.
+      </p>
+
+      <div class="plan-grid">
+        <article class="plan-card">
+          <h3 class="plan-name">Starter</h3>
+          <p class="plan-price">$39<small>/mo</small></p>
+          <p class="plan-extra">Quarterly: $105 &nbsp;|&nbsp; Annual: $374</p>
+          <p class="plan-desc">Perfect for beginners starting their fitness journey.</p>
+          <ul class="plan-features">
+            <li class="yes">Full gym access</li>
+            <li class="yes">Locker room &amp; showers</li>
+            <li class="yes">Group classes (3/week)</li>
+            <li class="yes">Basic fitness assessment</li>
+            <li class="no">Personal training sessions</li>
+            <li class="no">Nutrition consultation</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Get Started</a>
+        </article>
+
+        <article class="plan-card featured">
+          <span class="plan-badge">Most Popular</span>
+          <h3 class="plan-name">Elite</h3>
+          <p class="plan-price">$89<small>/mo</small></p>
+          <p class="plan-extra">Quarterly: $240 &nbsp;|&nbsp; Annual: $854</p>
+          <p class="plan-desc">The ultimate package for serious athletes who demand results.</p>
+          <ul class="plan-features">
+            <li class="yes">Everything in Starter</li>
+            <li class="yes">Unlimited group classes</li>
+            <li class="yes">4 PT sessions / month</li>
+            <li class="yes">Nutrition consultation</li>
+            <li class="yes">Progress tracking app</li>
+            <li class="yes">Priority booking</li>
+          </ul>
+          <a href="#contact" class="btn btn-dark">Join Elite</a>
+        </article>
+
+        <article class="plan-card">
+          <h3 class="plan-name">Legend</h3>
+          <p class="plan-price">$149<small>/mo</small></p>
+          <p class="plan-extra">Quarterly: $402 &nbsp;|&nbsp; Annual: $1,430</p>
+          <p class="plan-desc">Unlimited access to all facilities and personalized coaching.</p>
+          <ul class="plan-features">
+            <li class="yes">Everything in Elite</li>
+            <li class="yes">Unlimited PT sessions</li>
+            <li class="yes">Custom meal plans</li>
+            <li class="yes">Recovery suite access</li>
+            <li class="yes">Guest passes (2/month)</li>
+            <li class="yes">VIP lounge access</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Go Legend</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="schedule">
+    <div class="container">
+      <p class="section-kicker">Train With Us</p>
+      <h2 class="section-title">WEEKLY <span>CLASS SCHEDULE</span></h2>
+      <p class="section-sub">
+        Every class, every day, every time - in one clear table.
+        Filter by day to find the session that fits your routine.
+      </p>
+
+      <div class="day-filter" id="dayFilter">
+        <button class="day-btn active" data-day="all" type="button">All Days</button>
+        <button class="day-btn" data-day="Mon" type="button">Mon</button>
+        <button class="day-btn" data-day="Tue" type="button">Tue</button>
+        <button class="day-btn" data-day="Wed" type="button">Wed</button>
+        <button class="day-btn" data-day="Thu" type="button">Thu</button>
+        <button class="day-btn" data-day="Fri" type="button">Fri</button>
+        <button class="day-btn" data-day="Sat" type="button">Sat</button>
+        <button class="day-btn" data-day="Sun" type="button">Sun</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="schedule-table" id="scheduleTable">
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Time</th>
+              <th>Class</th>
+              <th>Coach</th>
+              <th>Intensity</th>
+            </tr>
+          </thead>
+          <tbody id="scheduleBody">
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="cta-overlay"></div>
+    <div class="container cta-content">
+      <h2>NO MORE <span>EXCUSES</span></h2>
+      <p>Pick a plan, check the class schedule and send us an enquiry. Your first week is on us.</p>
+      <div class="hero-buttons">
+        <a href="#membership" class="btn btn-red">Claim Free Week</a>
+        <a href="#contact" class="btn btn-ghost">Talk To A Coach</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="section-kicker">Get In Touch</p>
+        <h2 class="section-title">LET'S <span>TALK</span></h2>
+
+        <div class="contact-line">
+          <span class="contact-icon">&#9906;</span>
+          <div><h5>Location</h5><p>Mezzanine floor, Shimla Tower, Dastagir, Opposite Rizwan Park, Federal B Area Naseerabad Block 14 Gulberg Town, Karachi, Pakistan</p></div>
+        </div>
+        <div class="contact-line">
+          <span class="contact-icon">&#9990;</span>
+          <div><h5>Phone</h5><p>03212304035</p></div>
+        </div>
+        <div class="contact-line">
+          <span class="contact-icon">&#9993;</span>
+          <div><h5>Email</h5><p>info@purefitness.com</p></div>
+        </div>
+        <div class="contact-line">
+          <span class="contact-icon">&#9200;</span>
+          <div><h5>Hours</h5><p>Mon-Fri: 5AM-11PM &nbsp;|&nbsp; Sat-Sun: 6AM-9PM</p></div>
+        </div>
+      </div>
+
+      <!-- Enquiry form: validated with JavaScript (demonstration only - nothing is sent or stored) -->
+      <form class="enquiry-form" id="enquiryForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" placeholder="Ali">
+            <small class="error-msg" id="firstNameError"></small>
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" placeholder="Asif">
+            <small class="error-msg" id="lastNameError"></small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="text" id="email" placeholder="ali@example.com">
+          <small class="error-msg" id="emailError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="interest">Interested In</label>
+          <select id="interest">
+            <option value="">Choose an option...</option>
+            <option>Personal Training</option>
+            <option>Group Classes</option>
+            <option>Membership Plans</option>
+            <option>Corporate Wellness</option>
+          </select>
+          <small class="error-msg" id="interestError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Your Message</label>
+          <textarea id="message" rows="5" placeholder="Tell us about your goals and how we can help..."></textarea>
+          <small class="error-msg" id="messageError"></small>
+        </div>
+
+        <button type="submit" class="btn btn-red btn-full">Send Message</button>
+        <p class="form-success" id="formSuccess"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">PURE <span>FITNESS</span></a>
+        <p>Where champions are made. Elite training, world-class coaches, and a community that pushes you beyond your limits.</p>
+      </div>
+      <div>
+        <h5>Programs</h5>
+        <a href="#programs">Powerlifting</a>
+        <a href="#programs">HIIT Fusion</a>
+        <a href="#programs">Hypertrophy</a>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <a href="#facilities">Facilities</a>
+        <a href="#membership">Membership</a>
+        <a href="#schedule">Schedule</a>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <a href="#contact">Contact Us</a>
+        <a href="#contact">Opening Hours</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Pure Fitness Gym. Student project - front-end demonstration only.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
